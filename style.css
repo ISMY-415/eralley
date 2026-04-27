@@ -45,12 +45,14 @@ h1, h2, h3, h4, h5, h6 {
     transform: scale(1);
 }
 
-/* Dropdown styling */
+/* Navbar Dropdown styling (Dark Theme) */
 .nav-dropdown {
     visibility: hidden;
     opacity: 0;
     transform: translateY(10px);
     transition: all 0.2s ease-in-out;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
 }
 
 .nav-item:hover .nav-dropdown {
@@ -64,10 +66,27 @@ h1, h2, h3, h4, h5, h6 {
     opacity: 0;
     transform: translateX(10px);
     transition: all 0.2s ease-in-out;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
 }
 
 .sub-dropdown-trigger:hover .sub-dropdown {
     visibility: visible;
     opacity: 1;
     transform: translateX(0);
+}
+
+/* Carousel Styles */
+.carousel-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    pointer-events: none;
+    z-index: 10;
+}
+.carousel-slide.active {
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 20;
 }

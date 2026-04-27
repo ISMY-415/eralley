@@ -41,30 +41,41 @@ const navItems = [
     { name: '聯絡我', path: '#' }
 ];
 
-const categories = [
-    { id: 1, name: '關於我', desc: '故事從我開始', icon: 'user', color: 'bg-[#F4EFEB]' },
-    { id: 2, name: '旅遊', desc: '探索城市與遠方', icon: 'plane', color: 'bg-[#EBF1F4]' },
-    { id: 3, name: '美食', desc: '吃進城市的故事', icon: 'utensils', color: 'bg-[#F4EBEB]' },
-    { id: 4, name: '攝影', desc: '記錄光影與瞬間', icon: 'camera', color: 'bg-[#EBF4ED]' },
-    { id: 5, name: '烹飪', desc: '把日常煮成風景', icon: 'chef-hat', color: 'bg-[#FFF9E6]' },
-    { id: 6, name: '設計', desc: '美感與靈感整理', icon: 'pen-tool', color: 'bg-[#F0EEF5]' },
+const featuredArticles = [
+    { id: 1, title: '走進昭和時代的時光機：台南老屋咖啡館巡禮', tag: '精選旅遊', image: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80', link: '#' },
+    { id: 2, title: '晨間廚房：焦糖肉桂捲與深焙拿鐵的完美早晨', tag: '精選烹飪', image: 'https://images.unsplash.com/photo-1509315811345-672d83ef2fbc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80', link: '#' },
+    { id: 3, title: '光影與材質的對話：居家空間設計靈感', tag: '精選設計', image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80', link: '#' }
 ];
 
-const articles = [
-    { id: 1, title: '走進昭和時代的時光機：台南老屋咖啡館巡禮', summary: '斑駁的牆面、木質的窗框，每一口手沖咖啡都伴隨著時光的味道。', tag: '旅遊', date: '2026-04-15', image: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
-    { id: 2, title: '晨間廚房：焦糖肉桂捲與深焙拿鐵的完美早晨', summary: '揉麵團的過程是一種療癒，剛出爐的香氣是給自己最好的週末禮物。', tag: '烹飪', date: '2026-04-10', image: 'https://images.unsplash.com/photo-1509315811345-672d83ef2fbc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
-    { id: 3, title: '基隆雨都漫步：那些藏在巷弄裡的日式建築', summary: '撐著傘走在雨中，這座城市的歷史彷彿隨著雨水慢慢滲透出來。', tag: '旅遊', date: '2026-04-05', image: 'https://images.unsplash.com/photo-1524317112008-5d27e9cb6966?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
-    { id: 4, title: '光影與材質的對話：居家空間設計靈感', summary: '如何利用自然光與天然材質，打造一個讓人徹底放鬆的安靜角落。', tag: '設計', date: '2026-03-28', image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
-    { id: 5, title: '深夜食堂：一碗溫暖靈魂的日式茶泡飯', summary: '工作到深夜，最需要的不是大魚大肉，而是一碗清淡卻有深度的熱湯飯。', tag: '美食', date: '2026-03-20', image: 'https://images.unsplash.com/photo-1617093727343-374698b1b08d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' },
-    { id: 6, title: '街角光影：底片相機眼中的東京下町', summary: '沒有繁華的霓虹燈，只有生活最真實的樣貌。底片特有的顆粒感，記錄下最美的瞬間。', tag: '攝影', date: '2026-03-15', image: 'https://images.unsplash.com/photo-1493804714600-6edb1cd93080?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80' }
+const timelineArticles = [
+    { id: 1, title: '基隆雨都漫步：那些藏在巷弄裡的日式建築', summary: '撐著傘走在雨中，這座城市的歷史彷彿隨著雨水慢慢滲透出來。', tag: '旅遊', date: '2026-04-05', image: 'https://images.unsplash.com/photo-1524317112008-5d27e9cb6966?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' },
+    { id: 2, title: '深夜食堂：一碗溫暖靈魂的日式茶泡飯', summary: '工作到深夜，最需要的不是大魚大肉，而是一碗清淡卻有深度的熱湯飯。', tag: '美食', date: '2026-03-20', image: 'https://images.unsplash.com/photo-1617093727343-374698b1b08d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' },
+    { id: 3, title: '街角光影：底片相機眼中的東京下町', summary: '沒有繁華的霓虹燈，只有生活最真實的樣貌。底片特有的顆粒感，記錄下最美的瞬間。', tag: '攝影', date: '2026-03-15', image: 'https://images.unsplash.com/photo-1493804714600-6edb1cd93080?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' },
+    { id: 4, title: '花東縱谷的慢活時光：沿著193縣道兜風', summary: '放下繁雜的思緒，讓金黃色的稻浪與微風洗淨心靈。', tag: '旅遊', date: '2026-03-01', image: 'https://images.unsplash.com/photo-1495474472205-51f774aca9ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' }
 ];
 
 const photos = [
-    { id: 1, src: 'https://images.unsplash.com/photo-1511884642898-4c92249e20b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', span: 'col-span-2 row-span-2' },
-    { id: 2, src: 'https://images.unsplash.com/photo-1495474472205-51f774aca9ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'col-span-1 row-span-1' },
-    { id: 3, src: 'https://images.unsplash.com/photo-1505934333218-8fe21ff88d1c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'col-span-1 row-span-1' },
-    { id: 4, src: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'col-span-1 row-span-2' },
-    { id: 5, src: 'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'col-span-2 row-span-1' },
+    { id: 1, src: 'https://images.unsplash.com/photo-1511884642898-4c92249e20b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', span: 'aspect-square', location: '東京 街角' },
+    { id: 2, src: 'https://images.unsplash.com/photo-1495474472205-51f774aca9ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '台南 巷弄' },
+    { id: 3, src: 'https://images.unsplash.com/photo-1505934333218-8fe21ff88d1c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '台北 咖啡館' },
+    { id: 4, src: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '花蓮 縱谷' },
+    { id: 5, src: 'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '基隆 漁港' },
+];
+
+const cookingPhotos = [
+    { id: 1, src: 'https://images.unsplash.com/photo-1556910103-1c02745a872f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '早晨 廚房' },
+    { id: 2, src: 'https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '日式 擺盤' },
+    { id: 3, src: 'https://images.unsplash.com/photo-1495521821757-a1efb6729352?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '家常 料理' },
+    { id: 4, src: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '溫暖 湯品' },
+    { id: 5, src: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '餐桌 風景' },
+];
+
+const designPhotos = [
+    { id: 1, src: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '居家 空間' },
+    { id: 2, src: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '簡約 客廳' },
+    { id: 3, src: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '光影 對話' },
+    { id: 4, src: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '材質 搭配' },
+    { id: 5, src: 'https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80', span: 'aspect-square', location: '角落 靈感' },
 ];
 
 // DOM Render Functions
@@ -77,24 +88,24 @@ function renderNavbar() {
         const navItem = document.createElement('div');
         navItem.className = 'relative group nav-item py-4';
         
-        let html = `<a href="#" class="text-brand-darkgray hover:text-brand-wood transition-colors font-medium flex items-center">
+        let html = `<a href="${item.path || '#'}" class="text-gray-200 hover:text-white px-3 py-2 rounded-md transition-colors font-medium flex items-center">
             ${item.name}
             ${item.dropdown ? '<i data-lucide="chevron-down" class="ml-1 w-4 h-4"></i>' : ''}
         </a>`;
 
         if (item.dropdown) {
-            let dropdownHtml = `<div class="nav-dropdown absolute left-0 top-full w-48 bg-white border border-gray-100 rounded-md shadow-lg py-2 z-50">`;
+            let dropdownHtml = `<div class="nav-dropdown absolute left-0 top-full w-48 rounded-md shadow-lg py-2 z-50">`;
             item.dropdown.forEach(drop => {
                 dropdownHtml += `<div class="relative sub-dropdown-trigger">
-                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-[#F9F8F6] hover:text-[#C1A186] flex justify-between items-center">
+                    <a href="#" class="block px-4 py-2 text-sm text-gray-300 hover:text-white flex justify-between items-center transition-colors">
                         ${drop.name}
                         ${drop.subItems ? '<i data-lucide="chevron-down" class="w-3 h-3 -rotate-90"></i>' : ''}
                     </a>`;
                 
                 if (drop.subItems) {
-                    dropdownHtml += `<div class="sub-dropdown absolute left-full top-0 w-40 bg-white border border-gray-100 rounded-md shadow-lg py-2 ml-1">`;
+                    dropdownHtml += `<div class="sub-dropdown absolute left-full top-0 w-40 rounded-md shadow-lg py-2 ml-1">`;
                     drop.subItems.forEach(sub => {
-                        dropdownHtml += `<a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-[#F9F8F6] hover:text-[#C1A186]">${sub}</a>`;
+                        dropdownHtml += `<a href="#" class="block px-4 py-2 text-sm text-gray-300 hover:text-white transition-colors">${sub}</a>`;
                     });
                     dropdownHtml += `</div>`;
                 }
@@ -108,11 +119,11 @@ function renderNavbar() {
 
         // Mobile Item
         let mobileHtml = `<div>
-            <a href="#" class="block px-3 py-2 text-base font-medium text-brand-darkgray hover:text-brand-wood">${item.name}</a>`;
+            <a href="${item.path || '#'}" class="block px-3 py-2 text-base font-medium text-gray-200 hover:text-white transition-colors">${item.name}</a>`;
         if (item.dropdown) {
-            mobileHtml += `<div class="pl-6 pb-2 space-y-1">`;
+            mobileHtml += `<div class="pl-6 pb-2 space-y-1 mt-1 border-l border-gray-700 ml-4">`;
             item.dropdown.forEach(drop => {
-                mobileHtml += `<div><span class="block px-3 py-1 text-sm text-gray-500">${drop.name}</span></div>`;
+                mobileHtml += `<div><span class="block px-3 py-1 text-sm text-gray-400">${drop.name}</span></div>`;
             });
             mobileHtml += `</div>`;
         }
@@ -121,59 +132,122 @@ function renderNavbar() {
     });
 }
 
-function renderCategories() {
-    const container = document.getElementById('categories-container');
-    categories.forEach((cat, idx) => {
-        const delay = idx * 100;
-        const html = `
-            <a href="#" class="reveal-up block" style="transition-delay: ${delay}ms">
-                <div class="p-8 rounded-2xl ${cat.color} flex items-center space-x-6 cursor-pointer shadow-sm hover:shadow-md hover:-translate-y-1 hover:scale-[1.02] transition-all duration-300">
-                    <div class="p-4 bg-white rounded-full text-brand-darkgray shadow-sm">
-                        <i data-lucide="${cat.icon}" class="w-6 h-6 stroke-[1.5]"></i>
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-serif font-semibold text-brand-darkgreen mb-1">${cat.name}</h3>
-                        <p class="text-sm text-gray-500 font-light">${cat.desc}</p>
-                    </div>
+function renderCarousel() {
+    const container = document.getElementById('carousel-container');
+    const indicators = document.getElementById('carousel-indicators');
+    
+    // Insert slides before the controls
+    const controls = document.getElementById('carousel-prev');
+    
+    featuredArticles.forEach((art, idx) => {
+        // Slide
+        const slideHTML = `
+            <a href="${art.link}" class="carousel-slide block ${idx === 0 ? 'active' : ''}" data-index="${idx}">
+                <img src="${art.image}" class="w-full h-full object-cover" alt="${art.title}">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-8 md:p-12 text-white">
+                    <span class="px-3 py-1 bg-brand-wood text-white text-xs font-medium rounded-full mb-4 inline-block">${art.tag}</span>
+                    <h3 class="text-2xl md:text-4xl font-serif font-bold leading-tight max-w-3xl drop-shadow-md hover:text-brand-wood transition-colors">${art.title}</h3>
                 </div>
             </a>
         `;
-        container.insertAdjacentHTML('beforeend', html);
+        controls.insertAdjacentHTML('beforebegin', slideHTML);
+        
+        // Indicator
+        const indHTML = `<button class="w-2.5 h-2.5 rounded-full transition-all duration-300 ${idx === 0 ? 'bg-white scale-125' : 'bg-white/50 hover:bg-white/80'}" data-slide="${idx}"></button>`;
+        indicators.insertAdjacentHTML('beforeend', indHTML);
     });
+
+    // Carousel Logic
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.carousel-slide');
+    const dots = indicators.querySelectorAll('button');
+    
+    function goToSlide(n) {
+        slides[currentSlide].classList.remove('active');
+        dots[currentSlide].classList.remove('bg-white', 'scale-125');
+        dots[currentSlide].classList.add('bg-white/50');
+        
+        currentSlide = (n + slides.length) % slides.length;
+        
+        slides[currentSlide].classList.add('active');
+        dots[currentSlide].classList.remove('bg-white/50');
+        dots[currentSlide].classList.add('bg-white', 'scale-125');
+    }
+
+    document.getElementById('carousel-prev').addEventListener('click', () => goToSlide(currentSlide - 1));
+    document.getElementById('carousel-next').addEventListener('click', () => goToSlide(currentSlide + 1));
+    
+    dots.forEach((dot, idx) => {
+        dot.addEventListener('click', () => goToSlide(idx));
+    });
+
+    // Auto rotate
+    setInterval(() => goToSlide(currentSlide + 1), 6000);
 }
 
-function renderArticles() {
-    const container = document.getElementById('articles-container');
-    articles.forEach((art, idx) => {
-        const delay = idx * 100;
+function renderTimeline() {
+    const container = document.getElementById('timeline-container');
+    
+    timelineArticles.forEach((art, idx) => {
+        const isEven = idx % 2 === 0; // 0, 2, 4 = even (left image), 1, 3, 5 = odd (right image)
+        const isLast = idx === timelineArticles.length - 1;
+        
+        // Use reveal-up for animation
         const html = `
-            <article class="reveal-up group cursor-pointer flex flex-col" style="transition-delay: ${delay}ms">
-                <div class="relative overflow-hidden rounded-xl aspect-[4/3] mb-6">
-                    <img src="${art.image}" alt="${art.title}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                    <div class="absolute top-4 left-4">
-                        <span class="px-3 py-1 bg-white/90 backdrop-blur-sm text-brand-darkgray text-xs font-medium rounded-full">${art.tag}</span>
-                    </div>
+            <div class="reveal-up relative flex flex-col md:flex-row items-center justify-between ${isLast ? 'mb-12' : 'mb-16 pb-16 border-b border-gray-200'} group" style="transition-delay: ${idx * 100}ms">
+                
+                <!-- Left Side: Content or Image -->
+                <div class="w-full md:w-[45%] ${isEven ? 'order-1 md:order-1' : 'order-2 md:order-1 mt-6 md:mt-0 md:text-right'}">
+                    ${isEven ? `
+                        <a href="#" class="block overflow-hidden rounded-xl shadow-md aspect-video md:aspect-[4/3]">
+                            <img src="${art.image}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="${art.title}">
+                        </a>
+                    ` : `
+                        <span class="text-sm text-brand-wood font-medium tracking-wider mb-2 block">${art.date}</span>
+                        <h3 class="text-2xl font-serif font-bold text-brand-darkgreen mb-4 group-hover:text-brand-wood transition-colors">
+                            <a href="#">${art.title}</a>
+                        </h3>
+                        <p class="text-gray-500 font-light leading-relaxed">${art.summary}</p>
+                        <a href="#" class="inline-block mt-4 text-sm font-medium border-b border-brand-darkgray pb-0.5 hover:text-brand-wood hover:border-brand-wood transition-colors">閱讀全文</a>
+                    `}
                 </div>
-                <div class="flex-1 flex flex-col">
-                    <span class="text-xs text-gray-400 mb-2">${art.date}</span>
-                    <h3 class="text-xl font-serif font-bold text-brand-darkgray leading-snug mb-3 group-hover:text-[#C1A186] transition-colors">${art.title}</h3>
-                    <p class="text-gray-500 text-sm font-light leading-relaxed line-clamp-2 mt-auto">${art.summary}</p>
+                
+                <!-- Right Side: Image or Content -->
+                <div class="w-full md:w-[45%] ${isEven ? 'order-2 md:order-2 mt-6 md:mt-0' : 'order-1 md:order-2'}">
+                    ${!isEven ? `
+                        <a href="#" class="block overflow-hidden rounded-xl shadow-md aspect-video md:aspect-[4/3]">
+                            <img src="${art.image}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="${art.title}">
+                        </a>
+                    ` : `
+                        <span class="text-sm text-brand-wood font-medium tracking-wider mb-2 block">${art.date}</span>
+                        <h3 class="text-2xl font-serif font-bold text-brand-darkgreen mb-4 group-hover:text-brand-wood transition-colors">
+                            <a href="#">${art.title}</a>
+                        </h3>
+                        <p class="text-gray-500 font-light leading-relaxed">${art.summary}</p>
+                        <a href="#" class="inline-block mt-4 text-sm font-medium border-b border-brand-darkgray pb-0.5 hover:text-brand-wood hover:border-brand-wood transition-colors">閱讀全文</a>
+                    `}
                 </div>
-            </article>
+            </div>
         `;
         container.insertAdjacentHTML('beforeend', html);
     });
 }
 
-function renderPhotography() {
-    const container = document.getElementById('photography-container');
-    photos.forEach((photo, idx) => {
+function renderImageGrid(containerId, photosData) {
+    const container = document.getElementById(containerId);
+    photosData.forEach((photo, idx) => {
         const delay = idx * 100;
         const html = `
-            <div class="reveal-scale relative overflow-hidden rounded-lg group cursor-pointer ${photo.span}" style="transition-delay: ${delay}ms">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors z-10"></div>
-                <img src="${photo.src}" alt="Gallery image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-            </div>
+            <a href="${photo.src}" target="_blank" class="reveal-scale relative overflow-hidden rounded-lg group cursor-pointer block ${photo.span}" style="transition-delay: ${delay}ms">
+                <!-- 遮罩與地點文字 -->
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-all duration-300 z-10 flex items-center justify-center">
+                    <span class="text-white font-medium tracking-wider translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        ${photo.location}
+                    </span>
+                </div>
+                <img src="${photo.src}" alt="${photo.location}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+            </a>
         `;
         container.insertAdjacentHTML('beforeend', html);
     });
@@ -181,9 +255,11 @@ function renderPhotography() {
 
 // Initializations
 renderNavbar();
-renderCategories();
-renderArticles();
-renderPhotography();
+renderCarousel();
+renderTimeline();
+renderImageGrid('photography-container', photos);
+renderImageGrid('cooking-container', cookingPhotos);
+renderImageGrid('design-container', designPhotos);
 
 // Re-initialize icons after dynamic insertion
 lucide.createIcons();
@@ -192,11 +268,11 @@ lucide.createIcons();
 const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
-        navbar.classList.add('bg-[#F9F8F6]/90', 'backdrop-blur-md', 'shadow-sm', 'py-3');
-        navbar.classList.remove('bg-transparent', 'py-6');
+        navbar.classList.add('bg-brand-navbg', 'backdrop-blur-md', 'shadow-sm', 'py-1');
+        navbar.classList.remove('bg-transparent', 'py-1');
     } else {
-        navbar.classList.remove('bg-[#F9F8F6]/90', 'backdrop-blur-md', 'shadow-sm', 'py-3');
-        navbar.classList.add('bg-transparent', 'py-6');
+        navbar.classList.remove('bg-brand-navbg', 'backdrop-blur-md', 'shadow-sm', 'py-1');
+        navbar.classList.add('bg-transparent', 'py-1');
     }
 });
 
