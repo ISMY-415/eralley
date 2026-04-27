@@ -1,0 +1,73 @@
+/* Custom styles that aren't easily achieved via Tailwind CDN utility classes */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Noto Serif TC', serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #F9F8F6;
+}
+::-webkit-scrollbar-thumb {
+    background: #C1A186;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #a3856b;
+}
+
+/* Animations for JS Observer */
+.js-fade-element.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+.reveal-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-scale {
+    opacity: 0;
+    transform: scale(0.95);
+    transition: all 0.6s ease-out;
+}
+.reveal-scale.is-visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Dropdown styling */
+.nav-dropdown {
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.2s ease-in-out;
+}
+
+.nav-item:hover .nav-dropdown {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.sub-dropdown {
+    visibility: hidden;
+    opacity: 0;
+    transform: translateX(10px);
+    transition: all 0.2s ease-in-out;
+}
+
+.sub-dropdown-trigger:hover .sub-dropdown {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(0);
+}
